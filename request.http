@@ -1,0 +1,51 @@
+GET  http://127.0.0.1:8000/Advertisement/?created_at_before=2025-09-11
+
+
+
+
+###
+
+POST http://127.0.0.1:8000/Advertisement/
+Content-Type: application/json
+Authorization: Token c043df404520a58c16739b1363f53171ca989dab
+
+{
+    
+    "title": "первое тестовое объявление",
+    "description": "тест тест тест"
+
+}
+
+###
+
+DELETE http://127.0.0.1:8000/Advertisement/9/
+Authorization: Token c043df404520a58c16739b1363f53171ca989dab
+
+###
+
+POST http://127.0.0.1:8000/Advertisement/
+Content-Type: application/json
+Authorization: Token f9a2ef0d7df269c4e54844c55d1d485c0343bffe
+
+{
+    
+    "title": "второе тестовое объявление",
+    "description": "два два два"
+
+}
+
+###
+
+GET http://127.0.0.1:8000/Advertisement/28/
+Authorization: Token c043df404520a58c16739b1363f53171ca989dab
+
+###
+
+POST http://127.0.0.1:8000/Advertisement/
+
+{
+    
+    "title": "третье",
+    "description": "три три три"
+
+}
